@@ -30,7 +30,7 @@ public class Lab07B extends Application {
     @Override
     public void start(Stage stage) {
         BorderPane root = new BorderPane();
-        Label topLabel = new Label("Random game");
+        Label topLabel = new Label("ImageSlideShow");
         BorderPane.setMargin(topLabel, new Insets(20));
         root.setTop(topLabel);
 
@@ -108,7 +108,7 @@ public class Lab07B extends Application {
         root.setBottom(new VBox(buttonBox, bottomLabel));
 
         Scene scene = new Scene(root, 300, 350);
-        stage.setTitle("Java Games");
+        stage.setTitle("ImageSlideshow");
         stage.setScene(scene);
         stage.show();
     }
